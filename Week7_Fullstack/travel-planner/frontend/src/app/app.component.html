@@ -1,0 +1,25 @@
+<header class="navbar">
+
+  <div class="logo">
+    ✈️ <span>Travel Planner</span>
+  </div>
+
+  <nav>
+
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+      Home
+    </a>
+
+    <a routerLink="/trips" routerLinkActive="active">
+      My Trips
+    </a>
+
+    <a routerLink="/trips/new" routerLinkActive="active">
+      Plan Trip
+    </a>
+
+  </nav>
+
+</header>
+
+<router-outlet></router-outlet>

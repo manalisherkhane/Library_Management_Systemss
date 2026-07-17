@@ -1,0 +1,36 @@
+<div class="page">
+
+<h2>{{ isEditMode ? 'Edit Book' : 'Add Book' }}</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+
+<input
+formControlName="title"
+placeholder="Enter Book Title"
+required>
+
+<input
+formControlName="author"
+placeholder="Enter Author Name"
+required>
+
+<input
+formControlName="genre"
+placeholder="Enter Genre"
+required>
+
+<input
+formControlName="publicationYear"
+type="number"
+placeholder="Publication Year"
+required>
+
+<button type="submit" [disabled]="form.invalid">
+
+{{ isEditMode ? 'Update Book' : 'Save Book' }}
+
+</button>
+
+</form>
+
+</div>

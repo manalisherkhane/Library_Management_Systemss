@@ -1,0 +1,57 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI,sans-serif;
+}
+
+body{
+  background:#f5f7fb;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:white;
+  box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+  font-size:30px;
+  font-weight:bold;
+  color:#2563eb;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#555;
+  font-size:18px;
+  font-weight:600;
+}
+
+.nav-links a.active{
+  color:#2563eb;
+}
+
+.cart-count{
+
+background:#2563eb;
+
+color:white;
+
+padding:4px 10px;
+
+border-radius:50px;
+
+margin-left:5px;
+
+font-size:13px;
+
+}

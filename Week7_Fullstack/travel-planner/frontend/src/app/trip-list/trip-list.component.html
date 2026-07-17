@@ -1,0 +1,131 @@
+<div class="trip-page">
+
+    <div class="trip-header">
+
+        <div>
+            <h1>🌍 My Trips</h1>
+            <p>Manage and organize all your travel plans.</p>
+        </div>
+
+        <a routerLink="/trips/new" class="add-trip-btn">
+            + Plan New Trip
+        </a>
+
+    </div>
+
+    <
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h2>{{ totalTrips }}</h2>
+            <span>Total Trips</span>
+        </div>
+
+        <div class="stat-card">
+            <h2>${{ totalBudget | number:'1.0-0' }}</h2>
+            <span>Total Budget</span>
+        </div>
+
+        <div class="stat-card">
+            <h2>{{ filteredTrips.length }}</h2>
+            <span>Showing</span>
+        </div>
+
+    </div>
+
+    
+
+    <div class="search-section">
+
+        <input
+            type="text"
+            placeholder="🔍 Search destination..."
+            [(ngModel)]="searchText"
+            (input)="searchTrips()">
+
+    </div>
+
+    <p *ngIf="loading" class="loading">
+        Loading trips...
+    </p>
+
+    <p *ngIf="errorMessage" class="error">
+        {{ errorMessage }}
+    </p>
+
+    <div
+        *ngIf="!loading && filteredTrips.length===0"
+        class="empty">
+
+        <h2>No Trips Found ✈</h2>
+
+        <p>
+            Start planning your next adventure.
+        </p>
+
+        <a
+            routerLink="/trips/new"
+            class="add-trip-btn">
+
+            Plan Your First Trip
+
+        </a>
+
+    </div>
+
+    <div
+        class="trip-grid"
+        *ngIf="filteredTrips.length>0">
+
+        <div
+            class="trip-card"
+            *ngFor="let trip of filteredTrips">
+
+            <img
+                [src]="trip.imageUrl"
+                [alt]="trip.destination">
+
+            <div class="trip-card-body">
+
+                <h2>{{ trip.destination }}</h2>
+
+                <p class="description">
+                    {{ trip.description }}
+                </p>
+
+                <div class="trip-info">
+
+                    <p>📅 {{ trip.startDate }} → {{ trip.endDate }}</p>
+
+                    <p>💰 ${{ trip.budget | number:'1.0-0' }}</p>
+
+                </div>
+
+                <div class="actions">
+
+                    <a
+                        [routerLink]="['/trips/edit',trip.id]"
+                        class="edit-btn">
+
+                        Edit
+
+                    </a>
+
+                    <button
+                        (click)="deleteTrip(trip.id)"
+                        class="delete-btn">
+
+                        Delete
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

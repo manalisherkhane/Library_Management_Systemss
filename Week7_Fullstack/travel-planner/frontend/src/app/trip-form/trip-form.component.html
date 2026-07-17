@@ -1,0 +1,128 @@
+<div class="form-page">
+
+    <div class="form-card">
+
+        <div class="form-header">
+
+            <h1>
+                {{ isEditMode ? '✏️ Edit Trip' : '✈️ Plan Your Next Adventure' }}
+            </h1>
+
+            <p>
+                Fill in your travel details and start planning your unforgettable journey.
+            </p>
+
+        </div>
+
+        <p class="error" *ngIf="errorMessage">
+            {{ errorMessage }}
+        </p>
+
+        <form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+            <div class="form-group">
+
+                <label>Destination</label>
+
+                <input
+                    formControlName="destination"
+                    type="text"
+                    placeholder="e.g. Bali, Indonesia">
+
+                <small
+                    *ngIf="form.get('destination')?.touched && form.get('destination')?.invalid">
+
+                    Destination is required.
+
+                </small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Description</label>
+
+                <textarea
+                    rows="4"
+                    formControlName="description"
+                    placeholder="Describe your trip...">
+                </textarea>
+
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+
+                    <label>Start Date</label>
+
+                    <input
+                        type="date"
+                        formControlName="startDate">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>End Date</label>
+
+                    <input
+                        type="date"
+                        formControlName="endDate">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+
+                    <label>Budget ($)</label>
+
+                    <input
+                        type="number"
+                        formControlName="budget">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Image URL</label>
+
+                    <input
+                        type="text"
+                        formControlName="imageUrl"
+                        placeholder="https://image-url.com">
+
+                </div>
+
+            </div>
+
+            <div class="buttons">
+
+                <button
+                    class="save-btn"
+                    type="submit"
+                    [disabled]="submitting">
+
+                    {{ isEditMode ? 'Update Trip' : 'Create Trip' }}
+
+                </button>
+
+                <button
+                    class="cancel-btn"
+                    type="button"
+                    (click)="cancel()">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>

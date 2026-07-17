@@ -1,0 +1,94 @@
+<div class="library-container">
+
+  <div class="top-bar">
+    <div>
+      <h1>📚 My Book Library</h1>
+      <p>Manage your personal collection</p>
+    </div>
+
+    <div class="user-box">
+      <span>Hi, {{ authService.getUsername() }}</span>
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="action-bar">
+    <a routerLink="/books/new" class="add-btn">
+      + Add New Book
+    </a>
+  </div>
+
+  <div class="table-card">
+
+    <p class="loading" *ngIf="loading">
+      Loading books...
+    </p>
+
+    <table *ngIf="!loading">
+
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+          <th>Genre</th>
+          <th>Year</th>
+          <th width="170">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let book of books">
+
+          <td>{{book.title}}</td>
+
+          <td>{{book.author}}</td>
+
+          <td>
+            <span class="genre">
+              {{book.genre}}
+            </span>
+          </td>
+
+          <td>{{book.publicationYear}}</td>
+
+          <td>
+
+            <a
+              [routerLink]="['/books/edit',book.id]"
+              class="edit-btn">
+
+              Edit
+
+            </a>
+
+            <button
+              class="delete-btn"
+              (click)="deleteBook(book.id!)">
+
+              Delete
+
+            </button>
+
+          </td>
+
+        </tr>
+
+        <tr *ngIf="books.length===0">
+
+          <td colspan="5" class="empty">
+
+            📚 No books available.
+            Click "Add New Book" to get started.
+
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

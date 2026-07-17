@@ -1,0 +1,150 @@
+.cart-container{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.cart-header p{
+    color:#4f6df5;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.cart-header h1{
+    font-size:55px;
+    margin:10px 0 50px;
+}
+
+.empty-cart{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.empty-cart img{
+    width:170px;
+    margin-bottom:20px;
+}
+
+.empty-cart h2{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.empty-cart p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+.shop-btn{
+    background:#3d5afe;
+    color:white;
+    padding:14px 28px;
+    border-radius:10px;
+    text-decoration:none;
+    display:inline-block;
+    transition:.3s;
+}
+
+.shop-btn:hover{
+    background:#2b48d4;
+}
+
+.cart-items{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.cart-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.cart-card img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+}
+
+.details{
+    flex:1;
+    margin-left:30px;
+}
+
+.details h3{
+    font-size:22px;
+}
+
+.price{
+    color:#3d5afe;
+    font-size:22px;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.qty{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.qty button{
+    width:35px;
+    height:35px;
+    border:none;
+    background:#3d5afe;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.remove{
+    background:#ff4d4f;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.summary{
+    margin-top:40px;
+    text-align:right;
+}
+
+.summary h2{
+    margin:10px 0;
+}
+
+.clear-btn{
+    margin-top:20px;
+    background:black;
+    color:white;
+    padding:14px 30px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+.cart-card{
+    flex-direction:column;
+    text-align:center;
+}
+
+.details{
+    margin:20px 0;
+}
+
+.summary{
+    text-align:center;
+}
+
+}

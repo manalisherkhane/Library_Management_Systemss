@@ -1,0 +1,121 @@
+<section class="hero">
+  <p class="subtitle">DISCOVER OUR STORE</p>
+
+  <h1>Explore Products</h1>
+
+  <p class="description">
+    Find amazing products at affordable prices.
+  </p>
+</section>
+
+<div class="filter-box">
+  <div class="search-box">
+    <label>Search</label>
+    <input
+        type="text"
+        placeholder="Search products..."
+        [(ngModel)]="searchText">
+  </div>
+
+  <div class="category-box">
+    <label>Category</label>
+
+    <select [(ngModel)]="selectedCategory">
+
+    <option value="all">
+        All Categories
+    </option>
+
+    @for(category of categories; track category){
+
+        <option [value]="category">
+            {{ category }}
+        </option>
+
+    }
+
+</select>
+
+
+  </div>
+</div>
+
+@if(productService.loading()){
+
+<div class="loading">
+
+Loading Products...
+
+</div>
+
+}
+
+@if(productService.error()){
+
+<div class="error">
+
+{{productService.error()}}
+
+</div>
+
+}
+
+<div class="product-grid">
+
+@for(product of filteredProducts; track product.id){
+
+<div class="product-card">
+
+<div class="image-box">
+
+<img
+[src]="product.image"
+[alt]="product.title">
+
+<span class="badge">
+
+{{product.category}}
+
+</span>
+
+</div>
+
+<div class="card-body">
+
+<h3>
+
+{{product.title}}
+
+</h3>
+
+<p class="price">
+
+{{product.price | currency}}
+
+</p>
+
+<p class="rating">
+
+⭐ {{product.rating.rate}}
+
+<span>
+
+({{product.rating.count}} reviews)
+
+</span>
+
+</p>
+
+<button (click)="cartService.addToCart(product)">
+
+🛒 Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+}
+
+</div>

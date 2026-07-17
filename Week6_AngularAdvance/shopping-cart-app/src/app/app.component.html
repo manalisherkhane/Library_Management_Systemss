@@ -1,0 +1,21 @@
+<nav class="navbar">
+
+    <div class="logo">
+        🛒 ShopNest
+    </div>
+
+    <div class="nav-links">
+
+    <a routerLink="/">Home</a>
+
+    <a routerLink="/products">Products</a>
+
+   <a routerLink="/cart">
+  Cart ({{ cartService.totalItems() }})
+</a>
+
+</div>
+
+</nav>
+
+<router-outlet></router-outlet>

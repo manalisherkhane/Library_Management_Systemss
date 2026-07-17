@@ -1,0 +1,14 @@
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\config\GlobalExceptionHandler.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\config\SecurityConfig.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\controller\AuthController.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\controller\BookController.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\dto\AuthDtos.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\LibraryApplication.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\model\Book.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\model\User.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\repository\BookRepository.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\repository\UserRepository.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\security\JwtAuthFilter.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\security\JwtUtil.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\service\AuthService.java
+C:\Users\manal\OneDrive\Desktop\JEEV-LIFEWORKS\Jeev_lifeworks_projects\Week7_Fullstack\library-app\backend\src\main\java\com\example\library\service\BookService.java
